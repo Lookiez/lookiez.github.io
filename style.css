@@ -29,7 +29,7 @@ h1{font-size:clamp(65px,7.35vw,103px);font-weight:730;line-height:.91;letter-spa
 .intro p{font-size:clamp(17px,1.49vw,21px);max-width:23em;text-wrap:pretty;letter-spacing:-.025em;line-height:1.4}
 .media{padding:0;isolation:isolate;color:white;background:#151023;display:grid;place-items:center}
 .media>span:not(.caption,.play),.media:after,.game:before{position:absolute;inset:0;z-index:-1;background-repeat:no-repeat}
-.jester{background-image:url(assets/joker.webp);background-size:auto 155%;background-position:0 12%;clip-path:polygon(0 0,45% 0,29% 100%,0 100%)}
+.waikiki{width:45%;background-image:url(assets/waikiki-cover.webp);background-size:cover;background-position:50% 0;clip-path:polygon(0 0,100% 0,64.444% 100%,0 100%)}
 .diamond{background-image:url(assets/gem.webp);background-size:auto 136%;background-position:55% 57%;clip-path:polygon(45.5% 0,77% 0,61% 100%,29.5% 100%)}
 .sherlock{background-image:url(assets/book.webp);background-size:auto 153%;background-position:63% 34%;clip-path:polygon(77.5% 0,100% 0,100% 100%,61.5% 100%)}
 .media:after{content:'';background:linear-gradient(0deg,#090615e8,transparent 45%)}
